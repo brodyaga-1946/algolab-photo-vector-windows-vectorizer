@@ -1,0 +1,1 @@
+# algolab-photo-vector-windows-vectorizer
